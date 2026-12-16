@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="Suraj Adhikari — CSIT graduate exploring hardware, software and connected systems.">
+  <title>Suraj Adhikari — Exploring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand-mark" href="#home" aria-label="Suraj Adhikari home">SA<span>·</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#toolbox">Toolbox</a><a href="#projects">Projects</a>
+        <a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="topbar-actions">
+        <span class="location-tag">NEPAL / 2026</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme"><span class="theme-icon">◐</span></button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-meta mono"><span>PERSONAL ARCHIVE / 001</span><span>CSIT GRADUATE · NEPAL</span></div>
+        <div class="hero-main">
+          <p class="eyebrow"><span class="status-dot"></span> CURRENTLY EXPLORING</p>
+          <h1>Curious<br>by <span class="outline-word">nature.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">I’m Suraj — a CSIT graduate interested in how hardware, software and connected systems work together.</p>
+            <div class="hero-motion">
+              <span class="mono small-label">ENGINEERED BY</span>
+              <div class="rotating-line"><span id="rotatingWord">Practice</span><i></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-index mono"><span>01 — 09</span><span>SCROLL TO EXPLORE <b>↓</b></span><span>27°25' N / 84°55' E</span></div>
+      </section>
+
+      <section class="about section-wrap section-block" id="about">
+        <div class="section-heading"><span class="section-number mono">01 / ABOUT</span><h2>A little context.</h2></div>
+        <div class="about-grid">
+          <div class="portrait-frame">
+            <img src="assets/suraj.jpeg" alt="Portrait of Suraj Adhikari" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="portrait-placeholder"><span class="mono">IMAGE SLOT / 3:4</span><strong>SA</strong><span class="mono">PORTRAIT TO BE ADDED</span></div>
+            <span class="image-caption mono"></span>
+          </div>
+          <div class="about-copy">
+            <p class="big-copy">I am Suraj — a CSIT graduate who likes exploring how hardware, software and connected systems can work together.</p>
+            <p class="body-copy">I enjoy learning by building, testing ideas and figuring out how things work behind the screen. My interests move between programming, electronics, automation and creative experiments.</p>
+            <p class="body-copy">This site is a growing record of that process: things I have made, things I am learning, and ideas I have not figured out yet.</p>
+            <div class="about-facts">
+              <div><span class="mono">BASED IN</span><strong>Hetauda, Nepal</strong></div>
+              <div><span class="mono">COMPLETED</span><strong>BSc CSIT</strong></div>
+              <div><span class="mono">APPROACH</span><strong>Learn by making</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="toolbox section-wrap section-block" id="toolbox">
+        <div class="section-heading"><span class="section-number mono">02 / TOOLBOX</span><h2>Things I work with.</h2></div>
+        <div class="toolbox-intro"><p class="body-copy">A collection of languages and tools I have explored so far. The list will keep changing as I learn.</p><span class="mono tiny-note">NOT A FINAL INVENTORY ↗</span></div>
+        <div class="skills-grid">
+          <div class="skill-group"><span class="mono">01 — LANGUAGES</span><div class="skill-list"><span>Python</span><span>C</span><span>C++</span><span>C#</span></div></div>
+          <div class="skill-group"><span class="mono">02 — WEB</span><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></div>
+          <div class="skill-group"><span class="mono">03 — INTERESTS</span><div class="skill-list"><span>Programming</span><span>AI / ML</span><span>Creative work</span><span>Embedded systems</span></div></div>
+        </div>
+        <div class="toolbox-foot mono"><span>TOOLS ARE MEANS, NOT THE FINISH LINE.</span><span>↘ STILL LEARNING</span></div>
+      </section>
+
+      <section class="projects section-wrap section-block" id="projects">
+        <div class="section-heading"><span class="section-number mono">03 / PROJECT ARCHIVE</span><h2>Selected experiments.</h2></div>
+        <div class="projects-lead"><p class="body-copy">Small builds, class projects and experiments. Each one is a checkpoint — not necessarily a finished product.</p><span class="mono tiny-note">08 ENTRIES / CLICK TO EXPAND</span></div>
+        <div class="project-grid">
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/tictactoe.jpeg" alt="Tic tac toe project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">01 / IMAGE SLOT</span><b>× ○ ×</b></div></div>
+              <div class="project-info"><span class="mono project-id">01 / GAME</span><h3>Tic Tac Toe</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A simple implementation of the classic two-player game. Project notes and technical details will be added as the build is documented.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/walkietalkie.jpeg" alt="Walkie talkie project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">02 / IMAGE SLOT</span><b>)))</b></div></div>
+              <div class="project-info"><span class="mono project-id">02 / COMMUNICATION</span><h3>Walkie Talkie</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>An exploration of communication between devices. More information about the hardware, setup and process will be added later.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/gadgetstore.jpeg" alt="Gadget store project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">03 / IMAGE SLOT</span><b>[ STORE ]</b></div></div>
+              <div class="project-info"><span class="mono project-id">03 / WEB</span><h3>Gadget Store</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A storefront interface concept focused on presenting gadgets and organizing product information.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/voting.jpeg" alt="Voting system project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">04 / IMAGE SLOT</span><b>VOTE_</b></div></div>
+              <div class="project-info"><span class="mono project-id">04 / SYSTEM</span><h3>Voting System</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A project exploring the basic flow of recording and managing votes. Implementation details will be documented here.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/rockpaperscissors.jpeg" alt="Rock paper scissors project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">05 / IMAGE SLOT</span><b>✊ ✋ ✌</b></div></div>
+              <div class="project-info"><span class="mono project-id">05 / GAME</span><h3>Rock Paper Scissors</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A small game project built around conditional logic, user input and a little randomness.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/textregistry.jpeg" alt="Text registry project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">06 / IMAGE SLOT</span><b>TXT / 001</b></div></div>
+              <div class="project-info"><span class="mono project-id">06 / UTILITY</span><h3>Text Registry</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A text-focused utility experiment. A fuller explanation of its purpose and features can be added once the project is revisited.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/languagedata.jpeg" alt="Language data tooling project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">07 / IMAGE SLOT</span><b>abc → data</b></div></div>
+              <div class="project-info"><span class="mono project-id">07 / DATA</span><h3>Language Data Tooling</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>An experiment involving language-related data and tooling. The dataset, workflow and outcomes can be described here later.</p></div>
+          </article>
+          <article class="project-card" data-project>
+            <button class="project-trigger" type="button" aria-expanded="false">
+              <div class="project-image"><img src="assets/projects/developmentboard.jpeg" alt="Development board project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"><div class="project-placeholder"><span class="mono">08 / IMAGE SLOT</span><b>PCB_</b></div></div>
+              <div class="project-info"><span class="mono project-id">08 / HARDWARE</span><h3>Development Board</h3><span class="project-open">＋</span></div>
+            </button><div class="project-detail"><p>A hardware-oriented project. Board specifications, components and what it was designed to test will be added when available.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="journey section-wrap section-block" id="journey">
+        <div class="section-heading"><span class="section-number mono">04 / JOURNEY</span><h2>Learning in progress.</h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="mono timeline-date">HIGH SCHOOL</span><div><h3>Mathematics & Computer Science</h3><p>Hetauda School of Management and Social Sciences</p><span class="timeline-note mono">COMPLETED</span></div><span class="timeline-index mono">01</span></article>
+          <article class="timeline-item"><span class="mono timeline-date">GRADUATE</span><div><h3>BSc CSIT</h3><p>Hetauda City College</p><span class="timeline-note mono">COMPLETED</span></div><span class="timeline-index mono">02</span></article>
+        </div>
+      </section>
+
+      <section class="notes section-wrap section-block" id="notes">
+        <div class="section-heading"><span class="section-number mono">05 / FIELD NOTES</span><h2>Thoughts from the workbench.</h2></div>
+        <div class="notes-grid">
+          <div class="note-feature"><span class="mono">NOTE 001 / PRINCIPLE</span><p>Understanding comes from taking things apart, trying them, and putting them back together.</p><span class="mono">LEARN → BUILD → REFLECT</span></div>
+          <div class="note-side"><span class="mono">A WORK IN PROGRESS</span><p>This space is reserved for short notes, lessons learned, useful discoveries and occasional experiments.</p><p class="muted">No polished essays required. Just useful observations, collected over time.</p></div>
+        </div>
+      </section>
+
+      <section class="exploring section-wrap section-block">
+        <div class="section-heading"><span class="section-number mono">06 / NEXT DIRECTIONS</span><h2>Currently exploring.</h2></div>
+        <div class="explore-list">
+          <div><span class="mono">01</span><h3>Python & AI / ML</h3><span class="explore-arrow">↗</span></div>
+          <div><span class="mono">02</span><h3>Embedded Systems</h3><span class="explore-arrow">↗</span></div>
+          <div><span class="mono">03</span><h3>Electronics & Automation</h3><span class="explore-arrow">↗</span></div>
+          <div><span class="mono">04</span><h3>Creative Technology</h3><span class="explore-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <section class="contact section-wrap section-block" id="contact">
+        <div class="section-heading"><span class="section-number mono">07 / CONTACT</span><h2>Open to what’s next.</h2></div>
+        <div class="contact-layout">
+          <p class="contact-statement">I’m interested in learning opportunities, internships and degree projects where technology meets the real world—especially embedded systems, electronics and automation.</p>
+          <div class="contact-links">
+            <span class="mono">START A CONVERSATION</span>
+            <a class="email-link" href="mailto:surajad8@gmail.com">surajad8@gmail.com <b>↗</b></a>
+            <div class="social-links"><a href="https://www.instagram.com/suraj__adhikary?hvrq=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/suraj.adhikari.96742" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <div class="footer-top"><a class="brand-mark footer-mark" href="#home" aria-label="Back to top">SA<span>·</span></a><p>Made with <span id="footerWord">Curiosity</span><span class="footer-separator"> · </span>in Nepal.</p><a class="back-top mono" href="#home">BACK TO TOP ↑</a></div>
+      <div class="footer-bottom mono"><span>© <span id="year"></span> SURAJ ADHIKARI</span><span>BUILT WHILE EXPLORING.</span><span>END OF CURRENT ARCHIVE / 001</span></div>
+    </footer>
+  </div>
+</body>
+</html>
